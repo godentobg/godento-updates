@@ -1,7 +1,7 @@
 {
-    "versionName":  "2.3.213",
-    "versionCode":  403213,
-    "url":  "https://github.com/godentobg/godento-updates/releases/download/v2.3.213/GODENTO-2.3.213.apk",
-    "sha256":  "bef5ce6440f888fd323e59a65e4c19a43fc90a1c457ae57e3f9cefda84e18614",
-    "notes":  "2.3.213 — Лог: при нова инсталация „📋 Лог“ вече пише вярно „изключен“; при изключен лог се пазят само грешките ([GDE-ERR], до 50 реда) — при проблем има следа, без логът да расте"
+    "versionName":  "2.3.214",
+    "versionCode":  403214,
+    "url":  "https://github.com/godentobg/godento-updates/releases/download/v2.3.214/GODENTO-2.3.214.apk",
+    "sha256":  "2a234aec29ec58544189037bb61d84cb2873fcb99b3cf67befdd939a2322fc4c",
+    "notes":  "2.3.214 — Амб. „Зъбен статус“: остава само „✓ Готово“ (винаги активно, пита при незаписани кодове, не излиза по време на запис, без двойно докосване); Рег.: логове и резервно знаме за настройката „Към Регистрация след 1 мин.“"
 }
