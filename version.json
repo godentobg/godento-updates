@@ -1,7 +1,7 @@
 {
-    "versionName": "2.3.220",
-    "versionCode": 403220,
-    "url": "https://github.com/godentobg/godento-updates/releases/download/v2.3.220/GODENTO-2.3.220.apk",
-    "sha256": "9712864ed44bbe17e3cbeff38343b91e4fab900256520f3df94a3cbdb03bac49",
-    "notes": "2.3.220 — Амб., План на лечение: на по-тесен екран (телефон, таблет) „Прочети плана“, ▲▼, цената, забележката, името и статусът на плана вече работят (беше „Не намирам бутона „Печат“/„Обнови“ в плана“)."
+    "versionName": "2.3.221",
+    "versionCode": 403221,
+    "url": "https://github.com/godentobg/godento-updates/releases/download/v2.3.221/GODENTO-2.3.221.apk",
+    "sha256": "5967c78f16307636874fb4bca206f1f0e2ad9682b9e4388c6167852c8b218eae",
+    "notes": "2.3.221 — Пациент от дневния списък се отваря и в бази, в които ГОДЕНТО пише номера на пациента пред името (беше „Отвори се друг картон — опитайте отново“)."
 }
