@@ -1,7 +1,7 @@
 {
-    "versionName": "2.3.221",
-    "versionCode": 403221,
-    "url": "https://github.com/godentobg/godento-updates/releases/download/v2.3.221/GODENTO-2.3.221.apk",
-    "sha256": "5967c78f16307636874fb4bca206f1f0e2ad9682b9e4388c6167852c8b218eae",
-    "notes": "2.3.221 — Пациент от дневния списък се отваря и в бази, в които ГОДЕНТО пише номера на пациента пред името (беше „Отвори се друг картон — опитайте отново“)."
+    "versionName": "2.3.222",
+    "versionCode": 403222,
+    "url": "https://github.com/godentobg/godento-updates/releases/download/v2.3.222/GODENTO-2.3.222.apk",
+    "sha256": "bced61428c3da2cfe6b64527e1b4ad4d48cf7e0bd3ef9705f6ec232bb77ac1a4",
+    "notes": "2.3.222 — Амб., План на лечение: горе ред „Отстъпка: … · и по редове“ като в ГОДЕНТО — отстъпка за целия план (% или €) и превключвател за отстъпка по редове; при включен — отстъпка на всяка манипулация от цената на реда (% или €)."
 }
