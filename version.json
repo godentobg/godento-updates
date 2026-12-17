@@ -1,7 +1,7 @@
 {
-    "versionName": "2.3.236",
-    "versionCode": 403236,
-    "url": "https://github.com/godentobg/godento-updates/releases/download/v2.3.236/GODENTO-2.3.236.apk",
-    "sha256": "fcca895eb2c9bf1922ac43ad2d4ebd03765dbbdc10e0d5e5418337e92c9c0787",
-    "notes": "2.3.236 — Амбулатория: зъбният статус се попълва на отделна страница (бутон „🦷 Попълни зъбния статус“ в листа; кодовете и бутоните са в страницата; „✓ Потвърди“ и „← Назад“); при влизане статусът се чете наново от ГОДЕНТО. Регистрация: клавиш „ABC“ за латиница при имената и собствена клавиатура (цифри и букви) в „Търсене на пациент“."
+    "versionName": "2.3.237",
+    "versionCode": 403237,
+    "url": "https://github.com/godentobg/godento-updates/releases/download/v2.3.237/GODENTO-2.3.237.apk",
+    "sha256": "6fadf4fe62d9fadc63809a2c55f9c9185b55dcad28815069d68ea6ee74990f8b",
+    "notes": "2.3.237 — Почистени коментари в кода. Без промяна в работата на приложението."
 }
