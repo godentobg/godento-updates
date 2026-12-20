@@ -1,7 +1,7 @@
 {
-    "versionName": "2.3.241",
-    "versionCode": 403241,
-    "url": "https://github.com/godentobg/godento-updates/releases/download/v2.3.241/GODENTO-2.3.241.apk",
-    "sha256": "b3dd9f11ec705a7a36b8b436aa3d71d2beac436c4477b5f89724ae444673c41b",
-    "notes": "2.3.241 — Амбулатория: излизането от зъбния статус вече не чака 3 секунди („✕“ на прозорците на ГОДЕНТО се натиска по начина, който работи на таблет); същото при „Назад“ от избор на диагноза / лекар и при зъботехника."
+    "versionName": "2.3.242",
+    "versionCode": 403242,
+    "url": "https://github.com/godentobg/godento-updates/releases/download/v2.3.242/GODENTO-2.3.242.apk",
+    "sha256": "8ec6954ae2fadcc6cc2d4d7102cf553e34d10d41f1c266064203dbae1eb0e434",
+    "notes": "2.3.242 — Амбулатория: „Рецепта“ и „Мед. бележка“ са в заглавието на листа, под името на пациента (не в картата с манипулациите)."
 }
