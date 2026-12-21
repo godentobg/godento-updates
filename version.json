@@ -1,7 +1,7 @@
 {
-    "versionName": "2.3.244",
-    "versionCode": 403244,
-    "url": "https://github.com/godentobg/godento-updates/releases/download/v2.3.244/GODENTO-2.3.244.apk",
-    "sha256": "76ba377ecfa754d3e38491d982a9264e468c7503611bf23dc018e96be5d54158",
-    "notes": "2.3.244 — Амбулатория, „План на лечение“: поправка за бавното връщане с „← Към пациента“ на таблет и телефон (натискането на логото на ГОДЕНТО на сензорен екран)."
+    "versionName": "2.3.245",
+    "versionCode": 403245,
+    "url": "https://github.com/godentobg/godento-updates/releases/download/v2.3.245/GODENTO-2.3.245.apk",
+    "sha256": "547acfdc253b7189077eb49552f88c24b2dd0232147277ab05920395a53b25ee",
+    "notes": "2.3.245 — Амбулатория, „Снимки“: два нови бутона — „📷 Добави снимка“ (снимка от галерията или камерата на таблета направо в снимките на пациента) и „🔳 QR код“ (качване на снимки от телефон)."
 }
